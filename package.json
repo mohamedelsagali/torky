@@ -1,0 +1,21 @@
+{
+  "name": "service-management-system",
+  "version": "1.0.0",
+  "description": "منظومة إدارة خدمات كاملة مع واجهة أمامية وباك-إند",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "service",
+    "dashboard",
+    "backend",
+    "express"
+  ],
+  "author": "GitHub Copilot",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
